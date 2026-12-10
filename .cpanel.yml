@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/demoinmr/themarinatraders.com/
+    - /bin/rsync -av --exclude='.git' --exclude='.env' --exclude='storage/' --exclude='vendor/' ./ $DEPLOYPATH
