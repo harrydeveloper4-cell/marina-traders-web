@@ -335,7 +335,7 @@
                         <div class="lg:col-span-4">
                             <h3 class="text-white font-bold tracking-tight mb-4">Quick Links</h3>
                             <ul class="space-y-2.5">
-                                @foreach([['/cars','Find Cars'],['/cars/create','Sell Your Car'],['/how-to-buy','How to Buy'],['/about','About Us'],['/contact','Contact']] as [$u,$l])
+                                @foreach([['/cars','Find Cars'],['/cars/create',['/how-to-buy','How to Buy'],['/about','About Us'],['/contact','Contact']] as [$u,$l])
                                     <li><a href="{{ url($u) }}" class="text-sm text-ink-400 hover:text-white transition inline-flex items-center gap-1.5 group">
                                         <span class="w-0 group-hover:w-3 h-px bg-accent-400 transition-all"></span>{{ $l }}
                                     </a></li>
