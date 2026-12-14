@@ -23,7 +23,6 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         if (Schema::hasTable('configs')) {
-            // Saari settings ko key aur value ki form mein fetch kar ke share kar dein
             $config = Config::pluck('value', 'key')->all();
             View::share('config', $config);
         }

@@ -73,7 +73,6 @@ class SiteManagement extends Controller
             'message' => 'required|string',
         ]);
 
-        // Data array mein agar content field bhi required ho toh message daal dein
         $data = $request->all();
         if (!isset($data['content'])) {
             $data['content'] = $request->message;

@@ -55,10 +55,8 @@ class OrderController extends Controller
             return redirect()->route('buyer.dashboard')->with('info', 'You already have an active order for this car.');
         }
 
-        // Agar user ne modal mein phone number diya hai, toh use authenticated user ke phone column mein save/update kar dein
         if (!empty($validated['number'])) {
             $user = Auth::user();
-            // Check karein ke user model mein 'phone' column fillable hai ya nahi
             $user->phone = $validated['number'];
             $user->save();
         }

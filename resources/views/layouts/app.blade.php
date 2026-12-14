@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="csrf-token" content="{{ csrf_token() }}">
 
-        <meta name="description" content="@yield('meta_description', 'Marina Trader — Buy and sell quality used cars with confidence. Verified sellers, transparent pricing, and 24/7 support.')">
+        <meta name="description" content="@yield('meta_description', 'Marina Traders — Japan based used car exporter. Browse thousands of inspected Japanese used cars, transparent FOB pricing, and worldwide shipping from Japan to your port.')">
 
         <title>@yield('title', 'Home') — {{ $config['site_name'] }}</title>
         
@@ -27,15 +27,15 @@
                     <div class="flex items-center gap-5">
                         <span class="flex items-center gap-1.5">
                             <svg class="w-3.5 h-3.5 text-accent-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-                            150-Point Inspection on Every Car
+                            150-Point Quality Check on Every Vehicle
                         </span>
                         <span class="hidden md:flex items-center gap-1.5">
                             <svg class="w-3.5 h-3.5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-                            Verified Sellers Only
+                            Verified Exporters Only
                         </span>
                         <span class="hidden lg:flex items-center gap-1.5">
                             <svg class="w-3.5 h-3.5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                            24/7 Customer Support
+                            Round the Clock Support
                         </span>
                     </div>
                     <div class="flex items-center gap-4">
@@ -82,6 +82,9 @@
                                     $navItems = [
                                         ['url' => url('/cars'), 'match' => 'cars*', 'label' => 'Find Cars', 'icon' => '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>'],
                                         ['url' => url('/how-to-buy'), 'match' => 'how-to-buy*', 'label' => 'How to Buy', 'icon' => '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>'],
+                                        ['url' => url('/shipping-logistics'), 'match' => 'shipping-logistics*', 'label' => 'Shipping', 'icon' => '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 17V7a1 1 0 011-1h9v11M13 9h4l4 4v4h-2M3 17h1m4 0h8m4 0h1M6 17a2 2 0 104 0m6 0a2 2 0 104 0"/></svg>'],
+                                        ['url' => url('/import-guides'), 'match' => 'import-guides*', 'label' => 'Import Guides', 'icon' => '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12a9 9 0 0118 0M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg>'],
+                                        ['url' => url('/faq'), 'match' => 'faq*', 'label' => 'FAQ', 'icon' => '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>'],
                                         ['url' => url('/about'), 'match' => 'about*', 'label' => 'About', 'icon' => '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>'],
                                         ['url' => url('/contact'), 'match' => 'contact*', 'label' => 'Contact', 'icon' => '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>'],
                                     ];
@@ -264,8 +267,8 @@
                                     <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M2.5 5.5A3.5 3.5 0 016 2h8a3.5 3.5 0 013.5 3.5v1a.5.5 0 01-.5.5H3a.5.5 0 01-.5-.5v-1zM2 11h16v3.5A3.5 3.5 0 0114.5 18h-9A3.5 3.5 0 012 14.5V11z"/></svg>
                                     Newsletter
                                 </span>
-                                <h3 class="mt-3 text-2xl sm:text-3xl font-extrabold tracking-tight">Get weekly handpicked car deals in your inbox</h3>
-                                <p class="mt-2 text-white/80 max-w-lg">Join 25,000+ smart buyers. Price drops, fresh listings, and buying tips — every Tuesday.</p>
+                                <h3 class="mt-3 text-2xl sm:text-3xl font-extrabold tracking-tight">Get Weekly Japanese Car Deals in Your Inbox</h3>
+                                <p class="mt-2 text-white/80 max-w-lg">Join 25,000+ buyers. Fresh auction picks, price drops, and market updates from Japan, every Tuesday.</p>
                             </div>
                             <form class="w-full" method="POST" action="{{ route('submit-newsletter') }}">
                                 @csrf
@@ -274,7 +277,7 @@
                                     <input id="newsletter-email" name="email" type="email" required placeholder="you@example.com"
                                            class="flex-1 px-4 py-3 rounded-xl bg-white text-ink-900 placeholder:text-ink-400 focus:outline-none focus:ring-2 focus:ring-white/40">
                                     <button type="submit" class="btn btn-md bg-ink-950 hover:bg-ink-900 text-white">
-                                        SUbmit
+                                        Subscribe
                                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                                     </button>
                                 </div>
@@ -288,15 +291,15 @@
                             <a href="{{ url('/') }}" class="flex items-center gap-2.5 mb-5">
                                 <img src="{{ asset($config['logo']) }}" alt="{{ $config['site_name'] ?? 'Logo' }}" class="h-11 object-cover rounded-xl shadow-lg shadow-brand-600/20">
                             </a>
-                            <p class="text-sm text-ink-400 leading-relaxed max-w-sm mb-6">Your trusted partner in finding the perfect car. Quality vehicles, transparent deals, and exceptional customer service every step of the way.</p>
+                            <p class="text-sm text-ink-400 leading-relaxed max-w-sm mb-6">Marina Traders is a Japan based used car exporter serving buyers in over 50 countries. We source, inspect, and ship quality vehicles from Japanese auctions directly to you.</p>
                             <div class="grid grid-cols-3 gap-3 mb-6">
                                 <div class="text-center p-3 rounded-xl bg-white/5 ring-1 ring-white/10">
                                     <div class="text-lg font-extrabold text-white">10K+</div>
-                                    <div class="text-[11px] text-ink-400 mt-0.5">Listings</div>
+                                    <div class="text-[11px] text-ink-400 mt-0.5">Cars Listed</div>
                                 </div>
                                 <div class="text-center p-3 rounded-xl bg-white/5 ring-1 ring-white/10">
                                     <div class="text-lg font-extrabold text-white">500+</div>
-                                    <div class="text-[11px] text-ink-400 mt-0.5">Sellers</div>
+                                    <div class="text-[11px] text-ink-400 mt-0.5">Exporters</div>
                                 </div>
                                 <div class="text-center p-3 rounded-xl bg-white/5 ring-1 ring-white/10">
                                     <div class="text-lg font-extrabold text-white">98%</div>
@@ -341,8 +344,7 @@
                                     </a></li>
                                 @endforeach
                             </ul>
-                        </div>
-                        
+                        </div>                       
 
                         <div class="lg:col-span-4">
                             <h3 class="text-white font-bold tracking-tight mb-4">Get in Touch</h3>
@@ -376,7 +378,7 @@
                     </div>
 
                     <div class="border-t border-white/10 mt-14 pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-ink-500">
-                        <p>© {{ date('Y') }} Marina Trader. All rights reserved.</p>
+                        <p>© {{ date('Y') }} Marina Traders. All rights reserved.</p>
                         <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
                             <a href="#" class="hover:text-white transition">Privacy Policy</a>
                             <a href="#" class="hover:text-white transition">Terms of Service</a>

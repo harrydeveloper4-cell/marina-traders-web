@@ -12,14 +12,14 @@
         <div class="text-center max-w-4xl mx-auto mb-12">
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-sm font-medium mb-6">
                 <span class="flex h-2 w-2 rounded-full bg-green-400 animate-pulse"></span>
-                Trusted by 10,000+ Happy Customers
+                Trusted by 10,000+ Satisfied Buyers Worldwide
             </div>
             <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-                Find Your Dream Car
-                <span class="text-blue-300">Today</span>
+                Buy Used Cars
+                <span class="text-blue-300">Directly from Japan</span>
             </h1>
             <p class="text-lg sm:text-xl text-blue-100 mb-10 max-w-2xl mx-auto leading-relaxed">
-                Browse thousands of quality vehicles from trusted sellers. Transparent pricing, easy financing, and a seamless buying experience.
+                Browse thousands of quality Japanese used cars from verified exporters. Honest pricing, full inspection reports, and worldwide shipping from our facilities in Japan to your doorstep.
             </p>
         </div>
 
@@ -32,28 +32,34 @@
                             <option value="">All Makes</option>
                             <option value="Toyota">Toyota</option>
                             <option value="Honda">Honda</option>
-                            <option value="Ford">Ford</option>
+                            <option value="Nissan">Nissan</option>
+                            <option value="Mazda">Mazda</option>
+                            <option value="Subaru">Subaru</option>
+                            <option value="Mitsubishi">Mitsubishi</option>
+                            <option value="Suzuki">Suzuki</option>
+                            <option value="Lexus">Lexus</option>
                             <option value="BMW">BMW</option>
                             <option value="Mercedes">Mercedes</option>
                             <option value="Audi">Audi</option>
-                            <option value="Nissan">Nissan</option>
-                            <option value="Hyundai">Hyundai</option>
-                            <option value="Kia">Kia</option>
-                            <option value="Mazda">Mazda</option>
+                            <option value="Volkswagen">Volkswagen</option>
                         </select>
                     </div>
                     <div>
                         <label class="block text-sm font-semibold text-gray-700 mb-2">Model</label>
                         <select name="model" class="w-full px-4 py-3 border border-gray-200 rounded-lg text-gray-900 focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-gray-50 transition">
                             <option value="">All Models</option>
-                            <option value="Camry">Camry</option>
                             <option value="Corolla">Corolla</option>
+                            <option value="Vitz">Vitz / Yaris</option>
                             <option value="Civic">Civic</option>
-                            <option value="Accord">Accord</option>
-                            <option value="Mustang">Mustang</option>
-                            <option value="F-150">F-150</option>
-                            <option value="3 Series">3 Series</option>
-                            <option value="C-Class">C-Class</option>
+                            <option value="City">City</option>
+                            <option value="Hilux">Hilux</option>
+                            <option value="Land Cruiser">Land Cruiser</option>
+                            <option value="Prado">Prado</option>
+                            <option value="Fit">Fit</option>
+                            <option value="Note">Note</option>
+                            <option value="Swift">Swift</option>
+                            <option value="Alto">Alto</option>
+                            <option value="Wagon R">Wagon R</option>
                         </select>
                     </div>
                     <div>
@@ -82,19 +88,19 @@
         <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto text-center">
             <div>
                 <div class="text-3xl sm:text-4xl font-bold text-white mb-1">10K+</div>
-                <div class="text-sm text-blue-200">Listings Available</div>
+                <div class="text-sm text-blue-200">Cars Listed</div>
             </div>
             <div>
                 <div class="text-3xl sm:text-4xl font-bold text-white mb-1">500+</div>
-                <div class="text-sm text-blue-200">Verified Sellers</div>
+                <div class="text-sm text-blue-200">Verified Exporters</div>
             </div>
             <div>
                 <div class="text-3xl sm:text-4xl font-bold text-white mb-1">98%</div>
-                <div class="text-sm text-blue-200">Satisfaction Rate</div>
+                <div class="text-sm text-blue-200">Buyer Satisfaction</div>
             </div>
             <div>
                 <div class="text-3xl sm:text-4xl font-bold text-white mb-1">24/7</div>
-                <div class="text-sm text-blue-200">Customer Support</div>
+                <div class="text-sm text-blue-200">Live Support</div>
             </div>
         </div>
     </div>
@@ -105,13 +111,13 @@
         <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-12">
             <div>
                 <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-3">
-                    Handpicked Selection
+                    Fresh from Japan
                 </span>
                 <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">
-                    Featured Cars
+                    Featured Japanese Used Cars for Sale
                 </h2>
                 <p class="text-gray-600 mt-2 max-w-xl">
-                    Discover our carefully selected premium vehicles with the best value for money.
+                    Hand selected from top auction houses across Japan. Every vehicle passes our 150 point quality check before listing.
                 </p>
             </div>
             <a href="{{ url('/cars') }}" class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold group">
@@ -166,13 +172,13 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-16">
             <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-3">
-                Why Choose Us
+                Why Buy from Marina Traders
             </span>
             <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                The Smartest Way to Buy & Sell Cars
+                The Simplest Way to Buy Japanese Cars Online
             </h2>
             <p class="text-gray-600 text-lg">
-                We make car trading simple, secure, and transparent — so you can drive with confidence.
+                We handle everything from sourcing at Japanese auctions to shipping your car overseas. You pick the car, we do the rest.
             </p>
         </div>
 
@@ -183,9 +189,9 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 mb-3">Verified Quality</h3>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Inspected and Verified</h3>
                 <p class="text-gray-600 leading-relaxed">
-                    Every car undergoes a rigorous 150-point inspection by certified mechanics before listing.
+                    Every vehicle goes through our 150 point quality check at our Japan facility. You get a full condition report with photos before you commit.
                 </p>
             </div>
 
@@ -195,9 +201,9 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 mb-3">Transparent Pricing</h3>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Real Prices, No Surprises</h3>
                 <p class="text-gray-600 leading-relaxed">
-                    No hidden fees, no surprise costs. See exactly what you pay — honest pricing guaranteed.
+                    The price you see is the price you pay. FOB Japan pricing with no hidden fees. We break down every cost so you know exactly where your money goes.
                 </p>
             </div>
 
@@ -207,9 +213,9 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 mb-3">Fast & Easy</h3>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Fast and Simple Process</h3>
                 <p class="text-gray-600 leading-relaxed">
-                    From browsing to buying in minutes. Our streamlined process gets you behind the wheel faster.
+                    From browsing to buying in just a few steps. Our team in Japan handles sourcing, paperwork, and export documentation so you can focus on picking the right car.
                 </p>
             </div>
 
@@ -219,9 +225,9 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 mb-3">24/7 Support</h3>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Support When You Need It</h3>
                 <p class="text-gray-600 leading-relaxed">
-                    Our dedicated support team is always available to help you with any questions.
+                    Our bilingual team is available around the clock. Whether you have a question about auction grades, shipping timelines, or import paperwork, we are here.
                 </p>
             </div>
         </div>
@@ -232,13 +238,13 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-12">
             <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-3">
-                Trusted Brands
+                Top Japanese Brands
             </span>
             <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                Popular Car Brands
+                Shop by Manufacturer
             </h2>
             <p class="text-gray-600 text-lg">
-                We carry vehicles from the most reputable manufacturers worldwide.
+                We source vehicles from every major Japanese manufacturer. Toyota, Honda, Nissan, Mazda, Subaru, Mitsubishi, and more.
             </p>
         </div>
 
@@ -247,16 +253,16 @@
             $brands = [
                 ['name' => 'Toyota', 'color' => 'from-red-500 to-red-600'],
                 ['name' => 'Honda', 'color' => 'from-blue-500 to-blue-600'],
-                ['name' => 'Ford', 'color' => 'from-blue-600 to-blue-800'],
-                ['name' => 'BMW', 'color' => 'from-sky-500 to-sky-700'],
-                ['name' => 'Mercedes', 'color' => 'from-gray-700 to-gray-900'],
-                ['name' => 'Audi', 'color' => 'from-slate-600 to-slate-800'],
                 ['name' => 'Nissan', 'color' => 'from-orange-500 to-orange-700'],
-                ['name' => 'Hyundai', 'color' => 'from-blue-400 to-blue-600'],
-                ['name' => 'Kia', 'color' => 'from-red-600 to-red-800'],
                 ['name' => 'Mazda', 'color' => 'from-blue-700 to-indigo-800'],
-                ['name' => 'Volkswagen', 'color' => 'from-sky-600 to-blue-800'],
-                ['name' => 'Tesla', 'color' => 'from-red-500 to-rose-700'],
+                ['name' => 'Subaru', 'color' => 'from-sky-500 to-sky-700'],
+                ['name' => 'Mitsubishi', 'color' => 'from-red-600 to-rose-700'],
+                ['name' => 'Suzuki', 'color' => 'from-blue-400 to-blue-600'],
+                ['name' => 'Lexus', 'color' => 'from-gray-700 to-gray-900'],
+                ['name' => 'BMW', 'color' => 'from-sky-600 to-blue-800'],
+                ['name' => 'Mercedes', 'color' => 'from-gray-600 to-gray-800'],
+                ['name' => 'Audi', 'color' => 'from-slate-600 to-slate-800'],
+                ['name' => 'Volkswagen', 'color' => 'from-blue-600 to-indigo-700'],
             ];
             $num = count($brands);
             @endphp

@@ -8,10 +8,13 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div>
-                    <h1 class="text-3xl font-bold text-gray-900 mb-2">Browse All Cars</h1>
-                    <p class="text-gray-600">
-                        {{ $cars->total() ?? count($cars ?? []) }} vehicles found
-                        @if(request()->hasAny(['make', 'model', 'price_range']))
+                    <h1 class="text-3xl font-bold text-gray-900 mb-2">Browse Japanese Used Cars for Sale</h1>
+                    <p class="text-gray-600 max-w-3xl">
+                        Search our full inventory of vehicles sourced from Japanese auctions. Every car is inspected at our Japan facility before listing. Use the filters to narrow down by make, model, year, mileage, price, and more.
+                    </p>
+                    <p class="text-sm text-gray-500 mt-2">
+                        Showing {{ $cars->total() ?? count($cars ?? []) }} vehicles | Sort by: Newest First
+                        @if(request()->hasAny(['make', 'makes', 'model', 'price_range', 'year_from', 'year_to', 'mileage', 'fuel_types', 'transmissions']))
                             <span class="text-blue-600 font-medium">(Filtered)</span>
                         @endif
                     </p>
@@ -65,7 +68,7 @@
                                 </h3>
                                 <div class="space-y-3 max-h-64 overflow-y-auto pr-2">
                                     @php
-                                    $makes = ['Toyota', 'Honda', 'Ford', 'BMW', 'Mercedes', 'Audi', 'Nissan', 'Hyundai', 'Kia', 'Mazda', 'Volkswagen', 'Tesla'];
+                                    $makes = ['Toyota', 'Honda', 'Nissan', 'Mazda', 'Subaru', 'Mitsubishi', 'Suzuki', 'Lexus', 'Daihatsu', 'Isuzu', 'BMW', 'Mercedes Benz', 'Audi', 'Volkswagen', 'Land Rover'];
                                     $selectedMakes = request()->input('makes', []);
                                     if(!is_array($selectedMakes)) $selectedMakes = [];
                                     @endphp
@@ -98,10 +101,10 @@
                                 <div class="grid grid-cols-2 gap-2">
                                     @php
                                     $priceRanges = [
-                                        ['0-10000', 'Under $10k'],
-                                        ['10000-25000', '$10k-$25k'],
-                                        ['25000-50000', '$25k-$50k'],
-                                        ['50000-100000', '$50k-$100k'],
+                                        ['0-5000', 'Under $5K'],
+                                        ['0-10000', 'Under $10K'],
+                                        ['0-25000', 'Under $25K'],
+                                        ['0-50000', 'Under $50K'],
                                     ];
                                     @endphp
                                     @foreach($priceRanges as $range)
@@ -152,11 +155,11 @@
                                 <div class="space-y-3">
                                     @php
                                     $mileageOptions = [
-                                        ['0-50000', '0 - 50,000 km'],
-                                        ['50000-100000', '50k - 100k km'],
-                                        ['100000-150000', '100k - 150k km'],
-                                        ['150000-200000', '150k - 200k km'],
-                                        ['200000+', '200k+ km'],
+                                        ['0-50000', 'Under 50,000 km'],
+                                        ['50000-100000', '50,000 to 100,000 km'],
+                                        ['100000-150000', '100,000 to 150,000 km'],
+                                        ['150000-200000', '150,000 to 200,000 km'],
+                                        ['200000+', '200,000 km+'],
                                     ];
                                     @endphp
                                     @foreach($mileageOptions as $mileage)
@@ -177,7 +180,7 @@
                                 </h3>
                                 <div class="space-y-3">
                                     @php
-                                    $fuelTypes = ['Petrol', 'Diesel', 'Electric', 'Hybrid', 'CNG'];
+                                    $fuelTypes = ['Petrol', 'Diesel', 'Electric', 'Hybrid'];
                                     @endphp
                                     @foreach($fuelTypes as $fuel)
                                         <label class="flex items-center gap-3 cursor-pointer group">
@@ -198,7 +201,7 @@
                                 </h3>
                                 <div class="space-y-3">
                                     @php
-                                    $transmissions = ['Automatic', 'Manual', 'CVT', 'Semi-Automatic'];
+                                    $transmissions = ['Automatic', 'Manual', 'CVT'];
                                     @endphp
                                     @foreach($transmissions as $trans)
                                         <label class="flex items-center gap-3 cursor-pointer group">
@@ -282,6 +285,50 @@
                         </a>
                     </div>
                 @endif
+            </div>
+        </div>
+
+        <div class="mt-16 bg-white rounded-3xl border border-gray-100 p-8 lg:p-12 shadow-sm">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
+                Why Buy Used Cars from Japan Through Marina Traders?
+            </h2>
+            <div class="space-y-5 text-gray-600 leading-relaxed text-lg max-w-4xl">
+                <p>
+                    Japan is one of the world's largest markets for used vehicles, and for good reason. Japanese car owners follow strict maintenance schedules mandated by the country's shaken inspection system. Every vehicle on the road must pass a rigorous government inspection every two years, which means cars in Japan are maintained to a higher standard than in most countries.
+                </p>
+                <p>
+                    At Marina Traders, we give overseas buyers direct access to this market. Our team attends auctions across Japan, sources vehicles from verified dealers, and runs every car through our own 150 point quality check. Whether you are looking for a reliable Toyota Hilux for work, a fuel efficient Honda Fit for daily driving, or a rugged Nissan Patrol for off road use, we source it, inspect it, and ship it to your port.
+                </p>
+                <p>
+                    We export to over 50 countries including Pakistan, Kenya, Tanzania, Uganda, the United Kingdom, the UAE, Thailand, the Philippines, and many more. Each shipment comes with full export documentation, marine insurance, and customs support to make your import as smooth as possible.
+                </p>
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-900 mt-10 mb-4">Popular Searches</h3>
+            <div class="flex flex-wrap gap-3">
+                @php
+                $popularSearches = [
+                    'Japanese SUVs for Sale',
+                    'Japanese Used Trucks for Sale',
+                    'Used Toyota from Japan',
+                    'Used Honda from Japan',
+                    'Used Nissan from Japan',
+                    'Low Mileage Japanese Cars',
+                    'Diesel Vehicles from Japan',
+                    '4x4 Trucks from Japan',
+                    'Japanese Cars for Sale in Pakistan',
+                    'Japanese Cars for Sale in Africa',
+                    'Japanese Cars for Sale in UK',
+                    'Japanese Cars for Sale in UAE',
+                    'Japanese Cars for Sale in Philippines',
+                    'Japanese Cars for Sale in Thailand',
+                ];
+                @endphp
+                @foreach($popularSearches as $search)
+                    <span class="inline-flex items-center px-4 py-2 rounded-full bg-gray-50 border border-gray-200 text-sm text-gray-700 hover:border-blue-300 hover:text-blue-600 transition cursor-pointer">
+                        {{ $search }}
+                    </span>
+                @endforeach
             </div>
         </div>
     </div>

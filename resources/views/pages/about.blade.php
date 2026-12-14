@@ -9,14 +9,14 @@
     </div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-sm font-semibold mb-6">
-            About Marina Trader
+            About Marina Traders
         </span>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-            Your Trusted Partner in
-            <span class="text-blue-300">Car Trading</span>
+            Your Trusted Partner for
+            <span class="text-blue-300">Japanese Used Cars</span>
         </h1>
         <p class="text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
-            Since 2010, Marina Trader has been connecting buyers and sellers with transparency, integrity, and a passion for great cars.
+            Based in Japan since day one. We source, inspect, and export quality used vehicles to buyers across the globe.
         </p>
     </div>
 </section>
@@ -29,36 +29,36 @@
                     Our Story
                 </span>
                 <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 leading-tight">
-                    Revolutionizing the Way You Buy & Sell Cars
+                    How We Got Here
                 </h2>
                 <div class="space-y-5 text-gray-600 leading-relaxed text-lg">
                     <p>
-                        Founded by automotive enthusiasts, Marina Trader started with a simple mission: to make car trading fair, transparent, and accessible for everyone. What began as a small local marketplace has grown into one of the most trusted automotive platforms.
+                        Marina Traders started with a simple idea: make it easy for overseas buyers to get quality Japanese used cars without the guesswork. We set up operations right here in Japan, close to the country's biggest auction houses and vehicle yards, so we could do what most exporters cannot. See every car in person before it ships.
                     </p>
                     <p>
-                        We believe that buying or selling a car shouldn't be a stressful experience. That's why we've built every aspect of our platform around trust — from verifying every seller to inspecting every vehicle listed on our marketplace.
+                        Over the years, that hands on approach built something bigger than a business. Buyers in Pakistan, the UK, Kenya, the UAE, the Philippines, Thailand, and dozens of other countries kept coming back because they knew what to expect from us. The car matches the listing. The price matches the quote. The documents show up on time.
                     </p>
                     <p>
-                        Today, thousands of happy customers rely on Marina Trader every month to find their dream car or get the best value for their vehicle. Our dedicated team works around the clock to ensure every transaction is smooth and secure.
+                        Today, our team in Japan handles everything from auction bidding and vehicle sourcing to quality checks, export paperwork, and shipping logistics. We have shipped thousands of vehicles to over 50 countries, and most of our business still comes from repeat buyers and referrals. That says more about how we work than any number on a page.
                     </p>
                 </div>
             </div>
             <div class="grid grid-cols-2 gap-4 lg:gap-6">
                 <div class="bg-gradient-to-br from-blue-500 to-blue-600 rounded-3xl p-6 lg:p-8 text-white shadow-xl shadow-blue-500/20">
                     <div class="text-4xl lg:text-5xl font-bold mb-2">15+</div>
-                    <p class="text-blue-100 font-medium">Years of Experience</p>
+                    <p class="text-blue-100 font-medium">Years in Japan's Auto Export Industry</p>
                 </div>
                 <div class="bg-gradient-to-br from-green-500 to-emerald-600 rounded-3xl p-6 lg:p-8 text-white shadow-xl shadow-green-500/20 mt-8">
                     <div class="text-4xl lg:text-5xl font-bold mb-2">50K+</div>
-                    <p class="text-green-100 font-medium">Cars Sold</p>
+                    <p class="text-green-100 font-medium">Vehicles Sourced and Inspected</p>
                 </div>
                 <div class="bg-gradient-to-br from-amber-500 to-orange-600 rounded-3xl p-6 lg:p-8 text-white shadow-xl shadow-amber-500/20">
                     <div class="text-4xl lg:text-5xl font-bold mb-2">100K+</div>
-                    <p class="text-amber-100 font-medium">Happy Customers</p>
+                    <p class="text-amber-100 font-medium">Happy Buyers Worldwide</p>
                 </div>
                 <div class="bg-gradient-to-br from-purple-500 to-indigo-600 rounded-3xl p-6 lg:p-8 text-white shadow-xl shadow-purple-500/20 mt-8">
                     <div class="text-4xl lg:text-5xl font-bold mb-2">98%</div>
-                    <p class="text-purple-100 font-medium">Satisfaction Rate</p>
+                    <p class="text-purple-100 font-medium">Buyer Satisfaction Rate</p>
                 </div>
             </div>
         </div>
@@ -69,13 +69,13 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-16">
             <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-4">
-                Our Values
+                What We Stand For
             </span>
             <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                What Drives Us
+                How We Do Business
             </h2>
             <p class="text-lg text-gray-600">
-                Core principles that guide everything we do.
+                These are not slogans on a wall. They are how our team operates every day at our Japan facility.
             </p>
         </div>
 
@@ -86,9 +86,9 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 mb-3">Trust & Transparency</h3>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Straight Talk</h3>
                 <p class="text-gray-600 leading-relaxed">
-                    Every vehicle is inspected, every seller is verified, and every price is honest. No hidden fees, no surprises.
+                    We tell you what a car is worth and what it is not. If a vehicle has issues, you hear about it before you buy, not after. Our inspection reports hold nothing back because trust is not built on surprises.
                 </p>
             </div>
 
@@ -98,9 +98,9 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 mb-3">Customer First</h3>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Buyers Come First</h3>
                 <p class="text-gray-600 leading-relaxed">
-                    Our 24/7 support team goes above and beyond to ensure your experience is nothing short of exceptional.
+                    Every decision we make starts with one question: does this make things better for the buyer? That is why we invested in our own inspection yard, hired bilingual staff, and built a support system that works across time zones.
                 </p>
             </div>
 
@@ -110,9 +110,9 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 mb-3">Innovation</h3>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Always Getting Better</h3>
                 <p class="text-gray-600 leading-relaxed">
-                    We constantly innovate to make car trading easier — from smart search algorithms to secure digital transactions.
+                    We track every shipment, every customer question, every hiccup. When something can be faster or smoother, we fix it. Our process today is sharper than it was last year, and next year it will be better still.
                 </p>
             </div>
         </div>
@@ -165,7 +165,7 @@
             Ready to Get Started?
         </h2>
         <p class="text-xl text-blue-100 mb-10 max-w-2xl mx-auto leading-relaxed">
-            Join thousands of happy customers who found their perfect car with Marina Trader.
+            Browse our inventory of Japanese used cars or talk to our team about sourcing the exact car you need.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="{{ url('/cars') }}" class="inline-flex items-center justify-center px-8 py-4 bg-white text-blue-600 font-bold rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300">

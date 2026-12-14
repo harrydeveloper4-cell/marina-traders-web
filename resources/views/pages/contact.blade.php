@@ -16,7 +16,7 @@
             <span class="text-blue-300">Hear From You</span>
         </h1>
         <p class="text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
-            Whether you have questions, feedback, or need support — our team is ready to help you.
+            Have a question about a car, need help with an order, or want to start the buying process? Our Japan based team is ready to help.
         </p>
     </div>
 </section>
@@ -52,8 +52,8 @@
                             </div>
 
                             <div>
-                                <x-input-label for="phone" :value="__('Phone Number')" class="mb-2 text-sm font-semibold text-gray-700" />
-                                <input id="phone" type="tel" name="phone" value="{{ old('phone') ?? (Auth::check() ? (Auth::user()->phone ?? '') : '') }}" placeholder="+1 (555) 000-0000" class="w-full px-4 py-3.5 border border-gray-200 rounded-xl text-gray-900 placeholder:text-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-gray-50 hover:bg-white transition @error('phone') border-red-300 ring-1 ring-red-100 @enderror">
+                                <x-input-label for="phone" :value="__('Phone Number (with country code)')" class="mb-2 text-sm font-semibold text-gray-700" />
+                                <input id="phone" type="tel" name="phone" value="{{ old('phone') ?? (Auth::check() ? (Auth::user()->phone ?? '') : '') }}" placeholder="+92 300 0000000" class="w-full px-4 py-3.5 border border-gray-200 rounded-xl text-gray-900 placeholder:text-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-gray-50 hover:bg-white transition @error('phone') border-red-300 ring-1 ring-red-100 @enderror">
                                 @error('phone')
                                     <p class="mt-2 text-sm text-red-600">{{ $message }}</p>
                                 @enderror
@@ -63,12 +63,11 @@
                                 <x-input-label for="subject" :value="__('Subject')" class="mb-2 text-sm font-semibold text-gray-700" />
                                 <select id="subject" name="subject" class="w-full px-4 py-3.5 border border-gray-200 rounded-xl text-gray-900 focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-gray-50 hover:bg-white transition @error('subject') border-red-300 ring-1 ring-red-100 @enderror">
                                     <option value="">Select topic</option>
-                                    <option value="general" {{ old('subject') == 'general' ? 'selected' : '' }}>General Inquiry</option>
                                     <option value="buying" {{ old('subject') == 'buying' ? 'selected' : '' }}>Buying a Car</option>
-                                    <option value="selling" {{ old('subject') == 'selling' ? 'selected' : '' }}>Selling a Car</option>
-                                    <option value="support" {{ old('subject') == 'support' ? 'selected' : '' }}>Customer Support</option>
-                                    <option value="feedback" {{ old('subject') == 'feedback' ? 'selected' : '' }}>Feedback</option>
-                                    <option value="partnership" {{ old('subject') == 'partnership' ? 'selected' : '' }}>Business Partnership</option>
+                                    <option value="shipping" {{ old('subject') == 'shipping' ? 'selected' : '' }}>Shipping Question</option>
+                                    <option value="order-status" {{ old('subject') == 'order-status' ? 'selected' : '' }}>Order Status</option>
+                                    <option value="import-help" {{ old('subject') == 'import-help' ? 'selected' : '' }}>Import Help</option>
+                                    <option value="general" {{ old('subject') == 'general' ? 'selected' : '' }}>General Question</option>
                                 </select>
                                 @error('subject')
                                     <p class="mt-2 text-sm text-red-600">{{ $message }}</p>
@@ -117,7 +116,7 @@
                                 </svg>
                             </div>
                             <div>
-                                <h4 class="font-bold text-gray-900 mb-1">Our Address</h4>
+                                <h4 class="font-bold text-gray-900 mb-1">Our Office</h4>
                                 <p class="text-gray-600 text-sm leading-relaxed">
                                     {{ $config['address'] }}
                                 </p>
@@ -140,6 +139,7 @@
                                 <a href="tel:{{ $config['support_number'] }}" class="text-gray-600 hover:text-blue-600 transition text-sm block mt-1">
                                     {{ $config['support_number'] }} (Support)
                                 </a>
+                                <p class="text-xs text-gray-500 mt-1.5">Available Mon to Sat, 9 AM to 6 PM (JST)</p>
                             </div>
                         </div>
                     </div>
@@ -159,6 +159,7 @@
                                 <a href="mailto:{{ $config['support_email'] }}" class="text-gray-600 hover:text-blue-600 transition text-sm block mt-1">
                                     {{ $config['support_email'] }} (Support)
                                 </a>
+                                <p class="text-xs text-gray-500 mt-1.5">We typically reply within a few hours</p>
                             </div>
                         </div>
                     </div>
@@ -183,6 +184,7 @@
                                         <span class="font-semibold text-gray-900 text-red-600">{{ $config['sunday'] }}</span>
                                     </li>
                                 </ul>
+                                <p class="text-xs text-gray-500 mt-2">Online support available 24/7</p>
                             </div>
                         </div>
                     </div>
@@ -193,10 +195,10 @@
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                         </svg>
-                        Need Immediate Help?
+                        Need Help Right Now?
                     </h4>
                     <p class="text-blue-100 text-sm leading-relaxed mb-5">
-                        Our Live Chat agents are online right now. Get instant answers to your questions!
+                        Our team is online and ready to chat. Click below to start a live conversation with one of our car export specialists.
                     </p>
                     <button class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-white text-blue-600 font-bold rounded-xl hover:bg-gray-50 transition shadow-md">
                         <span class="relative flex h-3 w-3">
@@ -246,8 +248,9 @@
                         </svg>
                     </div>
                     <div>
-                        <h4 class="font-bold text-gray-900 text-sm">Come Visit Our Showroom</h4>
-                        <p class="text-xs text-gray-600 mt-0.5 line-clamp-1">{{ $showroomAddress }}</p>
+                        <h4 class="font-bold text-gray-900 text-sm">Visit Our Office in Japan</h4>
+                        <p class="text-xs text-gray-600 mt-0.5 line-clamp-1">Walk ins welcome during business hours. See our inspection yard and meet the team.</p>
+                        <p class="text-xs text-gray-500 mt-0.5 line-clamp-1">{{ $showroomAddress }}</p>
                     </div>
                 </div>
 

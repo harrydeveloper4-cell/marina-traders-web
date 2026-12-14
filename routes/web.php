@@ -114,6 +114,18 @@ Route::get('/how-to-buy', function () {
     return view('pages.how-to-buy');
 })->name('how-to-buy');
 
+Route::get('/shipping-logistics', function () {
+    return view('pages.shipping-logistics');
+})->name('shipping-logistics');
+
+Route::get('/import-guides', function () {
+    return view('pages.import-guides');
+})->name('import-guides');
+
+Route::get('/faq', function () {
+    return view('pages.faq');
+})->name('faq');
+
 Route::get('/contact', function () {
     return view('pages.contact');
 })->name('contact');

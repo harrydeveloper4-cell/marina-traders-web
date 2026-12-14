@@ -9,14 +9,14 @@
     </div>
     <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-sm font-semibold mb-6">
-            Buying Process
+            How It Works
         </span>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-            How to Buy a Car
-            <span class="text-blue-300">the Easy Way</span>
+            Buy a Japanese Used Car
+            <span class="text-blue-300">in 4 Simple Steps</span>
         </h1>
         <p class="text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
-            Finding and buying your dream car is just 4 simple steps away. We've streamlined everything to make it fast, safe, and stress-free.
+            Whether you are a first time buyer or a seasoned importer, our team in Japan walks you through every step. From picking the right car to watching it roll off the ship in your country.
         </p>
     </div>
 </section>
@@ -30,51 +30,51 @@
             $steps = [
                 [
                     'number' => 1,
-                    'title' => 'Browse & Discover',
-                    'desc' => 'Explore our vast inventory of thousands of quality vehicles. Use powerful filters to narrow down by make, model, price, year, mileage, features, and more. Save your favorites to compare later.',
+                    'title' => 'Browse and Choose Your Car',
+                    'desc' => 'Start by searching our live inventory of Japanese used cars. Filter by make, model, year, mileage, and price range to find exactly what you need. Every listing includes auction grade details, a full photo gallery, and our 150 point inspection report.',
                     'icon' => '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>',
                     'color' => 'from-blue-500 to-blue-600',
                     'shadow' => 'shadow-blue-500/30',
                     'bg' => 'bg-blue-50',
                     'text' => 'text-blue-600',
                     'border' => 'border-blue-100',
-                    'tips' => ['Use advanced filters', 'Save favorite cars', 'Compare side-by-side']
+                    'tips' => ['Use auction grades to compare condition across vehicles', 'Check the mileage in kilometers (most Japanese cars are low mileage due to strict shaken inspections)', 'Save your favorite cars and set up alerts for new arrivals']
                 ],
                 [
                     'number' => 2,
-                    'title' => 'Connect with Seller',
-                    'desc' => 'Once you find a car you love, contact the seller directly through our secure messaging system. Ask questions, request more photos, or schedule a viewing and test drive at a convenient time.',
+                    'title' => 'Get a Quote and Confirm Your Order',
+                    'desc' => 'Once you find a car you like, request a quote. We provide a full cost breakdown including the FOB Japan price, shipping to your nearest port, and estimated import duties for your country. No hidden charges, no last minute fees. When you are ready, place a deposit to lock in your vehicle.',
                     'icon' => '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>',
                     'color' => 'from-indigo-500 to-indigo-600',
                     'shadow' => 'shadow-indigo-500/30',
                     'bg' => 'bg-indigo-50',
                     'text' => 'text-indigo-600',
                     'border' => 'border-indigo-100',
-                    'tips' => ['Ask detailed questions', 'Request more photos', 'Schedule test drive']
+                    'tips' => ['FOB (Free on Board) means the price covers everything up to the ship in Japan', 'Ask about RoRo (Roll on, Roll off) vs container shipping for your destination', 'We can source specific cars from upcoming Japanese auctions if you do not see what you want']
                 ],
                 [
                     'number' => 3,
-                    'title' => 'Inspect & Verify',
-                    'desc' => 'Every car comes with a detailed inspection report. We recommend getting an independent mechanical inspection for complete peace of mind. Verify service history, ownership documents, and vehicle condition.',
+                    'title' => 'We Handle Export and Shipping',
+                    'desc' => 'After your order is confirmed, our Japan team handles the rest. We process all export paperwork, deregister the vehicle in Japan, arrange marine insurance, and book your car onto the next available vessel. You get tracking updates at every stage.',
                     'icon' => '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>',
                     'color' => 'from-emerald-500 to-emerald-600',
                     'shadow' => 'shadow-emerald-500/30',
                     'bg' => 'bg-emerald-50',
                     'text' => 'text-emerald-600',
                     'border' => 'border-emerald-100',
-                    'tips' => ['Review inspection report', 'Check service records', 'Verify documentation']
+                    'tips' => ['Shipping typically takes 3 to 6 weeks depending on your destination', 'All vehicles are covered by marine transit insurance', 'We provide every document you need for customs clearance in your country']
                 ],
                 [
                     'number' => 4,
-                    'title' => 'Secure Purchase',
-                    'desc' => 'Complete your purchase confidently with our secure payment system. Funds are held in escrow until you confirm delivery. We handle all paperwork, title transfer, and registration support for a seamless handover.',
+                    'title' => 'Receive Your Car',
+                    'desc' => 'Your car arrives at the destination port. We send you all shipping documents and customs paperwork ahead of time so clearance goes smoothly. Our team can also connect you with trusted clearing agents in many countries if you need local help.',
                     'icon' => '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>',
                     'color' => 'from-purple-500 to-purple-600',
                     'shadow' => 'shadow-purple-500/30',
                     'bg' => 'bg-purple-50',
                     'text' => 'text-purple-600',
                     'border' => 'border-purple-100',
-                    'tips' => ['Escrow payment protection', 'Paperwork assistance', 'Post-purchase support']
+                    'tips' => ['Check your country\'s import age restrictions before buying', 'Have your clearing agent ready before the ship arrives to avoid port storage fees', 'We stay in touch until your car is cleared and on the road']
                 ],
             ];
             @endphp
@@ -129,14 +129,11 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-16">
             <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-4">
-                Why Choose Marina Trader
+                Why Buy with Us
             </span>
             <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                Built for Your Peace of Mind
+                Built for Buyers Who Want It Done Right
             </h2>
-            <p class="text-lg text-gray-600">
-                Every purchase comes with exclusive protections and benefits.
-            </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
@@ -147,12 +144,9 @@
                     </svg>
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 mb-3">Buyer Protection</h3>
-                <p class="text-gray-600 leading-relaxed mb-4">
-                    Funds held securely in escrow until you confirm satisfaction with the vehicle delivery and condition.
+                <p class="text-gray-600 leading-relaxed">
+                    Your deposit is held securely until your vehicle ships. Every car is verified against its auction record, and you receive a full inspection report before you pay the balance. If something does not match, you get your deposit back.
                 </p>
-                <div class="flex items-center gap-2 text-sm font-semibold text-green-600">
-                    <span>Up to $100,000 coverage</span>
-                </div>
             </div>
 
             <div class="bg-white rounded-2xl border border-gray-100 p-6 lg:p-8 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
@@ -161,13 +155,10 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 mb-3">Quality Guaranteed</h3>
-                <p class="text-gray-600 leading-relaxed mb-4">
-                    Every vehicle undergoes a rigorous 150-point inspection by certified mechanics before listing.
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Quality You Can Trust</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    We have been exporting from Japan for years. Our inspection team checks every vehicle at our yard before it ships. Engine, transmission, body, interior, electrics. Nothing leaves without our sign off.
                 </p>
-                <div class="flex items-center gap-2 text-sm font-semibold text-blue-600">
-                    <span>150-point certified inspection</span>
-                </div>
             </div>
 
             <div class="bg-white rounded-2xl border border-gray-100 p-6 lg:p-8 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
@@ -176,13 +167,10 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path>
                     </svg>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 mb-3">24/7 Support</h3>
-                <p class="text-gray-600 leading-relaxed mb-4">
-                    Our dedicated customer success team is available around the clock to help with any questions.
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Always Available</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Whether it is 2 PM in Tokyo or 2 AM in Nairobi, our support team is reachable. Call, email, or WhatsApp us any time. We respond in hours, not days.
                 </p>
-                <div class="flex items-center gap-2 text-sm font-semibold text-purple-600">
-                    <span>Always here to help</span>
-                </div>
             </div>
         </div>
     </div>
@@ -194,19 +182,16 @@
         <div class="absolute bottom-0 left-0 w-96 h-96 rounded-full bg-white -ml-32 -mb-32 blur-3xl"></div>
     </div>
     <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
-            Find Your Dream Car Today
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-10">
+            Ready to Find Your Next Car?
         </h2>
-        <p class="text-xl text-blue-100 mb-10 max-w-2xl mx-auto leading-relaxed">
-            Start browsing thousands of quality vehicles now. Your perfect car is just a few clicks away.
-        </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="{{ url('/cars') }}" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-blue-600 font-bold rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300">
                 Start Browsing
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
             </a>
             <a href="{{ url('/contact') }}" class="inline-flex items-center justify-center px-8 py-4 bg-transparent border-2 border-white/30 text-white font-bold rounded-xl hover:bg-white/10 transition-all duration-300">
-                Have Questions?
+                Have Questions? Talk to Us
             </a>
         </div>
     </div>

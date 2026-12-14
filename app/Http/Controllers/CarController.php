@@ -258,7 +258,6 @@ class CarController extends Controller
         $validated['featured'] = $request->has('featured') ? true : false;
         $car->update($validated);
 
-        // 1. Handle deletion of checked existing images
         if ($request->has('delete_images')) {
             $imagesToDelete = CarImage::whereIn('id', $request->delete_images)
                 ->where('car_id', $car->id)
@@ -272,9 +271,7 @@ class CarController extends Controller
             }
         }
 
-        // 2. Handle new image uploads
         if ($request->hasFile('images')) {
-            // Agar pehle se koi khali placeholder image thi toh use hata sakte hain ya rehne dein
             $existingCount = $car->images()->where('image_path', '!=', '')->count();
             
             foreach ($request->file('images') as $i => $image) {
@@ -282,22 +279,17 @@ class CarController extends Controller
                 CarImage::create([
                     'car_id' => $car->id,
                     'image_path' => $path,
-                    // Agar pehle se koi image nahi thi to pehli wali ko primary bana do
                     'is_primary' => ($existingCount === 0 && $i === 0),
                     'sort_order' => $existingCount + $i,
                 ]);
             }
         }
 
-        // 3. Handle primary image change selection
         if ($request->filled('primary_image_id')) {
-            // Sabhi ko false karo
             $car->images()->update(['is_primary' => false]);
-            // Selected wali ko true karo
             $car->images()->where('id', $request->primary_image_id)->update(['is_primary' => true]);
         }
 
-        // Safety check: Agar saari images delete ho gayi hain aur ek bhi nahi bachi, to default empty record maintain karein
         if ($car->images()->count() === 0) {
             CarImage::create([
                 'car_id' => $car->id,
@@ -318,7 +310,6 @@ class CarController extends Controller
 
         $car->delete();
 
-        // Admin ke liye admin.cars.index par redirect karein
         return redirect()->route('admin.cars.index')->with('success', 'Car listing removed.');
     }
 }
